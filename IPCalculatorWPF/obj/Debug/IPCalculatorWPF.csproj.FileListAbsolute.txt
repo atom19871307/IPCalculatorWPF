@@ -1,0 +1,14 @@
+C:\Users\mayil\source\repos\IPCalculatorWPF\IPCalculatorWPF\obj\Debug\IPCalculatorWPF.csproj.AssemblyReference.cache
+C:\Users\mayil\source\repos\IPCalculatorWPF\IPCalculatorWPF\obj\Debug\App.g.cs
+C:\Users\mayil\source\repos\IPCalculatorWPF\IPCalculatorWPF\obj\Debug\IPCalculatorWPF_MarkupCompile.cache
+C:\Users\mayil\source\repos\IPCalculatorWPF\IPCalculatorWPF\bin\Debug\IPCalculatorWPF.exe.config
+C:\Users\mayil\source\repos\IPCalculatorWPF\IPCalculatorWPF\bin\Debug\IPCalculatorWPF.exe
+C:\Users\mayil\source\repos\IPCalculatorWPF\IPCalculatorWPF\bin\Debug\IPCalculatorWPF.pdb
+C:\Users\mayil\source\repos\IPCalculatorWPF\IPCalculatorWPF\obj\Debug\MainWindow.baml
+C:\Users\mayil\source\repos\IPCalculatorWPF\IPCalculatorWPF\obj\Debug\MainWindow.g.cs
+C:\Users\mayil\source\repos\IPCalculatorWPF\IPCalculatorWPF\obj\Debug\IPCalculatorWPF.g.resources
+C:\Users\mayil\source\repos\IPCalculatorWPF\IPCalculatorWPF\obj\Debug\IPCalculatorWPF.Properties.Resources.resources
+C:\Users\mayil\source\repos\IPCalculatorWPF\IPCalculatorWPF\obj\Debug\IPCalculatorWPF.csproj.GenerateResource.cache
+C:\Users\mayil\source\repos\IPCalculatorWPF\IPCalculatorWPF\obj\Debug\IPCalculatorWPF.csproj.CoreCompileInputs.cache
+C:\Users\mayil\source\repos\IPCalculatorWPF\IPCalculatorWPF\obj\Debug\IPCalculatorWPF.exe
+C:\Users\mayil\source\repos\IPCalculatorWPF\IPCalculatorWPF\obj\Debug\IPCalculatorWPF.pdb
