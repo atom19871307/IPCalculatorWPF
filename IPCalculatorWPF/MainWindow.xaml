@@ -101,7 +101,7 @@
 		<!-- Արդյունքների բլոկ (Results) -->
 		<StackPanel Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="3">
 			<DockPanel Margin="0,6">
-				<TextBox x:Name="ResultNetwork" Width="180" IsReadOnly="True" HorizontalAlignment="Left" Background="#15151A" BorderBrush="#252530" Foreground="#00FF66" FontWeight="Bold" TextChanged="ResultNetwork_TextChanged"/>
+				<TextBox x:Name="ResultNetwork" Width="180" IsReadOnly="True" HorizontalAlignment="Left" Background="#15151A" BorderBrush="#252530" Foreground="#00FF66" FontWeight="Bold" />
 				<TextBlock Text=" — адрес сети" Foreground="#CCCCCC" FontSize="14" VerticalAlignment="Center" Margin="15,0,0,0"/>
 			</DockPanel>
 

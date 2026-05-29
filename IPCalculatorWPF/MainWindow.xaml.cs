@@ -72,10 +72,5 @@ namespace IPCalculatorWPF
 			ResultTotal.Clear();
 			ResultHosts.Clear();
 		}
-
-		private void ResultNetwork_TextChanged(object sender, System.Windows.Controls.TextChangedEventArgs e)
-		{
-
-		}
 	}
 }
